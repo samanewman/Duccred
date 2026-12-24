@@ -1,0 +1,493 @@
+
+/* =================================
+   PALETA DE COLORES - DUCCRED
+================================= */
+
+:root {
+    --color-gris: #636565;
+    --color-celeste: #0ba5cc;
+    --color-verde: #6ed34e;
+    --color-fondo: #f5f7f8;
+    --color-turquesa: #058cb4;
+    --color-etiqueta: #e3fbfd;
+    --color-fondotrayectoria: #f5f9ff;
+
+    /* Colores complementarios */
+    --color-blanco: #ffffff;
+    --color-negro: #222222;
+}
+
+
+/* CONTENEDOR GENERAL */
+.menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3%;
+    box-sizing: border-box;
+}
+
+/* LOGO Y TEXTO */
+.contenedor-logo {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logo {
+    width: clamp(100px, 12vw, 180px);
+    height: auto;
+}
+
+#textologo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(0.7rem, 1.2vw, 1.2rem);
+    text-align: center;
+}
+
+/* MENÚ */
+.menuitems {
+    width: 75%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ELEMENTOS DEL MENÚ */
+.itemmenu {
+    text-align: center;
+}
+
+.itemmenu a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(0.8rem, 1.2vw, 1.1rem);
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--color-gris);
+}
+
+.itemmenu a:hover {
+    color: var(--color-turquesa);
+}
+
+
+/* ==============================
+   SECCION DE PRODUCTOS
+================================ */
+
+.productos {
+    width: 100%;
+    padding: 5rem 5%;
+    box-sizing: border-box;
+    background: var(--color-fondo);
+}
+
+.productos-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.subtitulo {
+    color: var(--color-verde);
+    font-family: 'Montserrat', sans-serif;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.productos-header h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    color: var(--color-celeste);
+    margin: .7rem 0;
+}
+
+.productos-header p {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-gris);
+    font-size: 1rem;
+}
+
+/* ==============================
+   CARRUSEL
+================================ */
+
+.productos-swiper {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 10px 10px 65px;
+    box-sizing: border-box;
+}
+
+.productos-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+/* ==============================
+   TARJETAS
+================================ */
+
+.card-producto {
+    width: 100%;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-blanco);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--color-fondo);
+    box-shadow: 0 4px 15px color-mix(in srgb, var(--color-negro) 6%, transparent);
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.card-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px color-mix(in srgb, var(--color-negro) 12%, transparent);
+}
+
+/* FRANJA SUPERIOR */
+
+.card-producto::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 7px;
+    background: linear-gradient(
+        90deg,
+        var(--color-celeste) 70%,
+        var(--color-verde) 70%
+    );
+}
+
+/* CONTENIDO */
+
+.contenido-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* ETIQUETA */
+
+.etiqueta-producto {
+    display: inline-block;
+    width: fit-content;
+    padding: .4rem .7rem;
+    border-radius: 5px;
+    background: var(--color-etiqueta);
+    color: var(--color-turquesa);
+    font-family: 'Montserrat', sans-serif;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+/* TITULO */
+
+.contenido-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.4;
+    color: var(--color-gris);
+    margin: 1rem 0 .6rem;
+}
+
+/* DESCRIPCION */
+
+.contenido-card p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: .85rem;
+    line-height: 1.6;
+    color: var(--color-gris);
+    margin: 0 0 1rem;
+}
+
+/* MONTO */
+
+.monto-producto {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(1.15rem, 1.5vw, 1.45rem);
+    font-weight: 900;
+    color: var(--color-celeste);
+    margin-top: auto;
+    padding: 1rem 0;
+}
+
+/* BOTON */
+
+.boton-producto {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    background: var(--color-celeste);
+    color: var(--color-blanco);
+    padding: .85rem;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .85rem;
+    font-weight: 700;
+    transition: background .3s ease;
+}
+
+.boton-producto:hover {
+    background: var(--color-turquesa);
+}
+
+/* ==============================
+   NAVEGACION SWIPER
+================================ */
+
+.productos-swiper .swiper-button-next,
+.productos-swiper .swiper-button-prev {
+    color: var(--color-turquesa);
+}
+
+.productos-swiper .swiper-pagination-bullet-active {
+    background: var(--color-turquesa);
+}
+
+
+/* ==============================
+   SECCIÓN TRAYECTORIA
+================================= */
+
+.trayectoria {
+    background-color: var(--color-fondotrayectoria);
+    padding: 90px 5%;
+}
+
+.trayectoria-contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+
+.trayectoria-header {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.etiqueta-seccion {
+    display: inline-block;
+    color: var(--color-turquesa);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.trayectoria-header h2 {
+    color: var(--color-gris);
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.trayectoria-intro {
+    color: #686d70;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Indicadores */
+
+.trayectoria-indicadores {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 720px;
+    margin: 0 auto 65px;
+    border-top: 1px solid #dce2e5;
+    border-bottom: 1px solid #dce2e5;
+}
+
+.indicador {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.indicador + .indicador {
+    border-left: 1px solid #dce2e5;
+}
+
+.indicador-numero {
+    color: var(--color-turquesa);
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2.8rem, 5vw, 3.8rem);
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.indicador-texto {
+    color: var(--color-gris);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Historia institucional */
+
+.trayectoria-historia {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.trayectoria-acento {
+    display: block;
+    width: 42px;
+    height: 3px;
+    background-color: var(--color-verde);
+    margin-bottom: 22px;
+}
+
+.trayectoria-historia h3 {
+    color: var(--color-gris);
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.trayectoria-historia p {
+    color: #686d70;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+footer {
+    background-color: #058cb4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 0;
+}
+
+.footertexto {
+    color: var(--color-blanco);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    text-align: center;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.footer-redes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-redes a {
+    color: var(--color-blanco);
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-redes a:hover {
+    color: var(--color-verde);
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+
+    .productos {
+        padding: 3rem 3%;
+    }
+
+    .productos-header {
+        margin-bottom: 2rem;
+    }
+
+    .productos-swiper {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .card-producto {
+        min-height: 320px;
+    }
+
+    .productos-swiper .swiper-button-next,
+    .productos-swiper .swiper-button-prev {
+        display: none;
+    }
+
+    .trayectoria {
+        padding: 65px 6%;
+    }
+
+    .trayectoria-header {
+        margin-bottom: 40px;
+    }
+
+    .trayectoria-header h2 {
+        font-size: 2rem;
+    }
+
+    .trayectoria-intro {
+        font-size: 0.9rem;
+    }
+
+    .trayectoria-indicadores {
+        margin-bottom: 45px;
+    }
+
+    .indicador {
+        padding: 25px 10px;
+    }
+
+    .indicador-numero {
+        font-size: 2.7rem;
+    }
+
+    .indicador-texto {
+        font-size: 0.78rem;
+        line-height: 1.5;
+    }
+
+    .trayectoria-historia h3 {
+        font-size: 1.5rem;
+    }
+
+    .trayectoria-historia p {
+        font-size: 0.88rem;
+    }
+}
+
+
