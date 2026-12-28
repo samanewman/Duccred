@@ -1,7 +1,12 @@
+/* ==========================================================
+   DUCCRED SERVICIOS FINANCIEROS
+   HOJA DE ESTILOS PRINCIPAL
+========================================================== */
 
-/* =================================
-   PALETA DE COLORES - DUCCRED
-================================= */
+
+/* ==========================================================
+   1. PALETA DE COLORES
+========================================================== */
 
 :root {
     --color-gris: #636565;
@@ -15,19 +20,31 @@
     /* Colores complementarios */
     --color-blanco: #ffffff;
     --color-negro: #222222;
+
+    /* Colores WhatsApp */
+    --wa-verde: #25D366;
+    --wa-verde-oscuro: #075E54;
+    --wa-verde-hover: #1ebe5d;
+    --wa-gris: #F0F2F5;
+    --wa-gris-borde: #D1D7DB;
+    --wa-texto: #3B4A54;
+    --wa-blanco: #FFFFFF;
 }
 
-/* Desplazamiento suave */
+
+/* ==========================================================
+   2. ESTILOS GENERALES
+========================================================== */
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: var(--altura-header, 0px);
 }
 
-/* CONTENEDOR GENERAL */
 
-/* ===================================
-   HEADER FLOTANTE - DUCCRED
-=================================== */
+/* ==========================================================
+   3. HEADER Y MENÚ PRINCIPAL
+========================================================== */
 
 header {
     position: sticky;
@@ -51,6 +68,8 @@ header {
 }
 
 
+/* Menú */
+
 .menu {
     width: 100%;
 
@@ -63,9 +82,12 @@ header {
     box-sizing: border-box;
 }
 
-/* LOGO Y TEXTO */
+
+/* Logo y texto */
+
 .contenedor-logo {
     width: 25%;
+
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -82,18 +104,22 @@ header {
     text-align: center;
 }
 
-/* MENÚ */
+
+/* Elementos del menú */
+
 .menuitems {
     width: 75%;
+
     display: flex;
     justify-content: space-around;
     align-items: center;
+
     list-style: none;
+
     padding: 0;
     margin: 0;
 }
 
-/* ELEMENTOS DEL MENÚ */
 .itemmenu {
     text-align: center;
 }
@@ -102,6 +128,7 @@ header {
     font-family: 'Montserrat', sans-serif;
     font-size: clamp(0.8rem, 1.2vw, 1.1rem);
     font-weight: 700;
+
     text-decoration: none;
     color: var(--color-gris);
 }
@@ -110,18 +137,20 @@ header {
     color: var(--color-turquesa);
 }
 
-/* ===================================
-   PORTADA PRINCIPAL - DUCCRED
-=================================== */
+
+/* ==========================================================
+   4. PORTADA PRINCIPAL
+========================================================== */
 
 .portada {
     width: 100%;
     padding: 15px 0;
     background: var(--color-fondo);
-    
 }
 
+
 /* Rectángulo principal */
+
 .portada-contenedor {
     width: 98%;
     max-width: 1400px;
@@ -136,40 +165,39 @@ header {
     align-items: center;
     gap: 50px;
 
-background:
-    radial-gradient(
-        circle at 15% 20%,
-        rgba(110, 211, 78, 0.35) 0%,
-        transparent 40%
-    ),
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(110, 211, 78, 0.35) 0%,
+            transparent 40%
+        ),
 
-    radial-gradient(
-        circle at 85% 80%,
-        rgba(255, 255, 255, 0.20) 0%,
-        transparent 45%
-    ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(255, 255, 255, 0.20) 0%,
+            transparent 45%
+        ),
 
-    linear-gradient(
-        135deg,
-        var(--color-celeste) 0%,
-        var(--color-turquesa) 55%,
-        #046d8d 100%
-    );
+        linear-gradient(
+            135deg,
+            var(--color-celeste) 0%,
+            var(--color-turquesa) 55%,
+            #046d8d 100%
+        );
 
     box-shadow:
-    0 20px 45px rgba(5, 140, 180, 0.20),
-    inset 0 2px 3px rgba(255, 255, 255, 0.25),
-    inset 0 -3px 8px rgba(0, 0, 0, 0.08);
+        0 20px 45px rgba(5, 140, 180, 0.20),
+        inset 0 2px 3px rgba(255, 255, 255, 0.25),
+        inset 0 -3px 8px rgba(0, 0, 0, 0.08);
 
-    /* Superior izquierda e inferior derecha redondeadas */
+    /* Esquinas superior izquierda e inferior derecha */
     border-radius: 90px 0 90px 0;
 
     overflow: hidden;
 }
 
-/* ===================================
-   IMAGEN CIRCULAR
-=================================== */
+
+/* Imagen circular */
 
 .portada-imagen {
     flex: 0 0 33%;
@@ -192,21 +220,23 @@ background:
     border: 8px solid rgba(255, 255, 255, 0.85);
 
     box-shadow:
-    0 0 0 5px rgba(110, 211, 78, 0.35),
-    0 15px 35px rgba(0, 0, 0, 0.20);
+        0 0 0 5px rgba(110, 211, 78, 0.35),
+        0 15px 35px rgba(0, 0, 0, 0.20);
 }
 
-/* ===================================
-   CONTENIDO DERECHO
-=================================== */
+
+/* Contenido derecho */
 
 .portada-contenido {
     flex: 1;
+
     color: var(--color-blanco);
     font-family: 'Montserrat', sans-serif;
 }
 
+
 /* Etiqueta */
+
 .portada-etiqueta {
     display: inline-block;
 
@@ -214,40 +244,43 @@ background:
     color: var(--color-turquesa);
 
     padding: 8px 16px;
-
     border-radius: 30px;
 
     font-size: 12px;
     font-weight: 700;
-
     letter-spacing: 1px;
 }
 
+
 /* Título */
+
 .portada-contenido h1 {
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(30px, 4vw, 52px);
+    font-weight: 800;
     line-height: 1.15;
 
     margin: 22px 0;
-    font-weight: 800;
-    font-family: 'Oswald', sans-serif;
 }
 
 .portada-contenido h1 span {
     color: var(--color-verde);
 }
 
+
 /* Descripción */
+
 .portada-contenido p {
     font-size: 17px;
     line-height: 1.7;
 
     max-width: 550px;
-
     margin-bottom: 30px;
 }
 
+
 /* Botón */
+
 .portada-boton {
     display: inline-block;
 
@@ -255,7 +288,6 @@ background:
     color: var(--color-negro);
 
     padding: 14px 28px;
-
     border-radius: 30px;
 
     text-decoration: none;
@@ -272,17 +304,21 @@ background:
 }
 
 
-
-/* ==============================
-   SECCION DE PRODUCTOS
-================================ */
+/* ==========================================================
+   5. SECCIÓN PRODUCTOS
+========================================================== */
 
 .productos {
     width: 100%;
     padding: 5rem 5%;
+
     box-sizing: border-box;
+
     background: var(--color-fondo);
 }
+
+
+/* Encabezado */
 
 .productos-header {
     text-align: center;
@@ -291,6 +327,7 @@ background:
 
 .subtitulo {
     color: var(--color-verde);
+
     font-family: 'Montserrat', sans-serif;
     font-size: .8rem;
     font-weight: 700;
@@ -300,6 +337,7 @@ background:
 .productos-header h2 {
     font-family: 'Oswald', sans-serif;
     font-size: clamp(1.5rem, 3vw, 2.5rem);
+
     color: var(--color-celeste);
     margin: .7rem 0;
 }
@@ -310,15 +348,16 @@ background:
     font-size: 1rem;
 }
 
-/* ==============================
-   CARRUSEL
-================================ */
+
+/* Carrusel Swiper */
 
 .productos-swiper {
     width: 100%;
     max-width: 1250px;
+
     margin: auto;
     padding: 10px 10px 65px;
+
     box-sizing: border-box;
 }
 
@@ -327,36 +366,51 @@ background:
     display: flex;
 }
 
-/* ==============================
-   TARJETAS
-================================ */
+
+/* Tarjetas */
 
 .card-producto {
     width: 100%;
     min-height: 340px;
+
     display: flex;
     flex-direction: column;
+
     background: var(--color-blanco);
+
     border-radius: 16px;
     overflow: hidden;
+
     border: 1px solid var(--color-fondo);
-    box-shadow: 0 4px 15px color-mix(in srgb, var(--color-negro) 6%, transparent);
-    transition: transform .3s ease,
-                box-shadow .3s ease;
+
+    box-shadow:
+        0 4px 15px
+        color-mix(in srgb, var(--color-negro) 6%, transparent);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
 }
 
 .card-producto:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px color-mix(in srgb, var(--color-negro) 12%, transparent);
+
+    box-shadow:
+        0 10px 25px
+        color-mix(in srgb, var(--color-negro) 12%, transparent);
 }
 
-/* FRANJA SUPERIOR */
+
+/* Franja superior */
 
 .card-producto::before {
     content: "";
+
     display: block;
+
     width: 100%;
     height: 7px;
+
     background: linear-gradient(
         90deg,
         var(--color-celeste) 70%,
@@ -364,77 +418,101 @@ background:
     );
 }
 
-/* CONTENIDO */
+
+/* Contenido de las tarjetas */
 
 .contenido-card {
     padding: 1.5rem;
+
     display: flex;
     flex-direction: column;
     flex: 1;
 }
 
-/* ETIQUETA */
+
+/* Etiqueta */
 
 .etiqueta-producto {
     display: inline-block;
+
     width: fit-content;
     padding: .4rem .7rem;
+
     border-radius: 5px;
+
     background: var(--color-etiqueta);
     color: var(--color-turquesa);
+
     font-family: 'Montserrat', sans-serif;
     font-size: .7rem;
     font-weight: 700;
+
     letter-spacing: .5px;
     text-transform: uppercase;
 }
 
-/* TITULO */
+
+/* Título */
 
 .contenido-card h3 {
     font-family: 'Montserrat', sans-serif;
     font-size: 1.15rem;
     line-height: 1.4;
+
     color: var(--color-gris);
+
     margin: 1rem 0 .6rem;
 }
 
-/* DESCRIPCION */
+
+/* Descripción */
 
 .contenido-card p {
     font-family: 'Montserrat', sans-serif;
     font-size: .85rem;
     line-height: 1.6;
+
     color: var(--color-gris);
+
     margin: 0 0 1rem;
 }
 
-/* MONTO */
+
+/* Monto */
 
 .monto-producto {
     font-family: 'Montserrat', sans-serif;
     font-size: clamp(1.15rem, 1.5vw, 1.45rem);
     font-weight: 900;
+
     color: var(--color-celeste);
+
     margin-top: auto;
     padding: 1rem 0;
 }
 
-/* BOTON */
+
+/* Botón */
 
 .boton-producto {
     display: block;
+
     width: 100%;
     box-sizing: border-box;
+
     text-align: center;
     text-decoration: none;
+
     background: var(--color-celeste);
     color: var(--color-blanco);
+
     padding: .85rem;
     border-radius: 8px;
+
     font-family: 'Montserrat', sans-serif;
     font-size: .85rem;
     font-weight: 700;
+
     transition: background .3s ease;
 }
 
@@ -442,9 +520,8 @@ background:
     background: var(--color-turquesa);
 }
 
-/* ==============================
-   NAVEGACION SWIPER
-================================ */
+
+/* Navegación Swiper */
 
 .productos-swiper .swiper-button-next,
 .productos-swiper .swiper-button-prev {
@@ -456,9 +533,9 @@ background:
 }
 
 
-/* ==============================
-   SECCIÓN TRAYECTORIA
-================================= */
+/* ==========================================================
+   6. SECCIÓN TRAYECTORIA
+========================================================== */
 
 .trayectoria {
     background-color: var(--color-fondotrayectoria);
@@ -470,6 +547,7 @@ background:
     margin: 0 auto;
 }
 
+
 /* Encabezado */
 
 .trayectoria-header {
@@ -480,38 +558,48 @@ background:
 
 .etiqueta-seccion {
     display: inline-block;
+
     color: var(--color-turquesa);
+
     font-family: 'Montserrat', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
+
     letter-spacing: 2px;
     margin-bottom: 18px;
 }
 
 .trayectoria-header h2 {
     color: var(--color-gris);
+
     font-family: 'Oswald', sans-serif;
     font-size: clamp(2rem, 4vw, 2.8rem);
     font-weight: 500;
     line-height: 1.2;
+
     margin-bottom: 18px;
 }
 
 .trayectoria-intro {
     color: #686d70;
+
     font-family: 'Montserrat', sans-serif;
     font-size: 1rem;
     line-height: 1.8;
+
     margin: 0;
 }
+
 
 /* Indicadores */
 
 .trayectoria-indicadores {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+
     max-width: 720px;
     margin: 0 auto 65px;
+
     border-top: 1px solid #dce2e5;
     border-bottom: 1px solid #dce2e5;
 }
@@ -521,6 +609,7 @@ background:
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     padding: 35px 20px;
     text-align: center;
 }
@@ -531,19 +620,23 @@ background:
 
 .indicador-numero {
     color: var(--color-turquesa);
+
     font-family: 'Oswald', sans-serif;
     font-size: clamp(2.8rem, 5vw, 3.8rem);
     font-weight: 600;
     line-height: 1.1;
+
     margin-bottom: 10px;
 }
 
 .indicador-texto {
     color: var(--color-gris);
+
     font-family: 'Montserrat', sans-serif;
     font-size: 0.9rem;
     font-weight: 500;
 }
+
 
 /* Historia institucional */
 
@@ -555,75 +648,93 @@ background:
 
 .trayectoria-acento {
     display: block;
+
     width: 42px;
     height: 3px;
+
     background-color: var(--color-verde);
+
     margin-bottom: 22px;
 }
 
 .trayectoria-historia h3 {
     color: var(--color-gris);
+
     font-family: 'Oswald', sans-serif;
     font-size: 1.7rem;
     font-weight: 500;
+
     margin-bottom: 20px;
 }
 
 .trayectoria-historia p {
     color: #686d70;
+
     font-family: 'Montserrat', sans-serif;
     font-size: 0.95rem;
     line-height: 1.9;
+
     margin-bottom: 15px;
 }
 
-/* ===================================
-   SECCIÓN CLIENTES - DUCCRED
-=================================== */
+
+/* ==========================================================
+   7. SECCIÓN CLIENTES
+========================================================== */
 
 .clientes {
     width: 100%;
     padding: 75px 0;
+
     background: var(--color-blanco);
+
     overflow: hidden;
+
     font-family: 'Montserrat', sans-serif;
 }
 
-/* ENCABEZADO */
+
+/* Encabezado */
 
 .clientes-encabezado {
     text-align: center;
+
     padding: 0 20px;
     margin-bottom: 45px;
+
     font-family: 'Oswald', sans-serif;
 }
 
 .clientes-encabezado h2 {
     font-size: clamp(30px, 4vw, 44px);
-    color: var(--color-celeste);
     font-weight: 800;
+
+    color: var(--color-celeste);
+
     margin: 18px 0;
 }
 
 .clientes-encabezado p {
     font-size: 16px;
-    color: var(--color-gris);
     line-height: 1.6;
+
+    color: var(--color-gris);
+
     max-width: 650px;
     margin: 0 auto;
 }
 
-/* CONTENEDOR DEL CARRUSEL */
+
+/* Contenedor del carrusel */
 
 .clientes-carrusel {
     width: 100%;
-    overflow: hidden;
 
     position: relative;
+    overflow: hidden;
 
     padding: 25px 0;
 
-    /* Difuminado en los extremos */
     mask-image: linear-gradient(
         to right,
         transparent,
@@ -632,24 +743,9 @@ background:
         transparent
     );
 }
-/* ===================================
-   CLIENTES - MODO ESTÁTICO
-=================================== */
 
-.clientes-track.clientes-estatico {
-    width: 100%;
 
-    justify-content: center;
-
-    animation: none;
-}
-
-/* Cuando hay un solo cliente, sin difuminado */
-.clientes-carrusel:has(.clientes-estatico) {
-    mask-image: none;
-}
-
-/* PISTA DE LOGOS */
+/* Pista de logos */
 
 .clientes-track {
     display: flex;
@@ -661,7 +757,21 @@ background:
     animation: moverClientes 25s linear infinite;
 }
 
-/* LOGOS */
+
+/* Modo estático */
+
+.clientes-track.clientes-estatico {
+    width: 100%;
+    justify-content: center;
+    animation: none;
+}
+
+.clientes-carrusel:has(.clientes-estatico) {
+    mask-image: none;
+}
+
+
+/* Logos */
 
 .cliente-logo {
     flex: 0 0 auto;
@@ -686,21 +796,25 @@ background:
     transition: all 0.3s ease;
 }
 
-/* EFECTO HOVER */
+
+/* Efecto hover */
 
 .cliente-logo img:hover {
     filter: grayscale(0%);
     opacity: 1;
+
     transform: scale(1.05);
 }
 
-/* PAUSAR AL PASAR EL MOUSE */
+
+/* Pausar animación */
 
 .clientes-carrusel:hover .clientes-track {
     animation-play-state: paused;
 }
 
-/* ANIMACIÓN */
+
+/* Animación infinita */
 
 @keyframes moverClientes {
     from {
@@ -708,70 +822,48 @@ background:
     }
 
     to {
-        transform: translateX(
-            calc(-50% - 35px)
-        );
+        transform: translateX(calc(-50% - 35px));
     }
 }
 
-/* RESPONSIVE */
 
-@media (max-width: 768px) {
-
-    .clientes {
-        padding: 55px 0;
-    }
-
-    .clientes-track {
-        gap: 35px;
-        animation-duration: 18s;
-    }
-
-    .cliente-logo {
-        width: 150px;
-        height: 90px;
-    }
-
-    .clientes-encabezado {
-        margin-bottom: 30px;
-    }
-}
-
-/* ACCESIBILIDAD */
-
-@media (prefers-reduced-motion: reduce) {
-    .clientes-track {
-        animation: none;
-    }
-}
-
-/* ===================================
-   SECCIÓN CONTACTO - DUCCRED
-=================================== */
+/* ==========================================================
+   8. SECCIÓN CONTACTO
+========================================================== */
 
 .contacto {
     width: 100%;
     padding: 90px 5%;
+
     background: var(--color-fondo);
+
     box-sizing: border-box;
+
     font-family: 'Montserrat', sans-serif;
 }
 
-/* ENCABEZADO */
+
+/* Encabezado */
 
 .contacto-encabezado {
     text-align: center;
+
     max-width: 750px;
     margin: 0 auto 55px;
+
     font-family: 'Oswald', sans-serif;
 }
 
 .contacto-etiqueta {
     display: inline-block;
+
     padding: 8px 18px;
+
     background: var(--color-etiqueta);
     color: var(--color-turquesa);
+
     border-radius: 30px;
+
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -779,18 +871,22 @@ background:
 
 .contacto-encabezado h2 {
     font-size: clamp(32px, 4vw, 48px);
-    color: var(--color-celeste);
-    margin: 18px 0;
     font-weight: 800;
+
+    color: var(--color-celeste);
+
+    margin: 18px 0;
 }
 
 .contacto-encabezado p {
     font-size: 17px;
-    color: var(--color-gris);
     line-height: 1.7;
+
+    color: var(--color-gris);
 }
 
-/* CONTENEDOR PRINCIPAL */
+
+/* Contenedor principal */
 
 .contacto-contenedor {
     max-width: 1250px;
@@ -803,22 +899,22 @@ background:
     align-items: start;
 }
 
-/* ===================================
-   FORMULARIO
-=================================== */
+
+/* Formulario */
 
 .contacto-formulario {
     background: var(--color-blanco);
+
     padding: 35px;
 
     border-radius: 24px;
-
     border: 1px solid #e5e9ec;
 
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
 }
 
-/* HEADER DEL FORMULARIO */
+
+/* Encabezado del formulario */
 
 .contacto-form-header {
     display: flex;
@@ -845,23 +941,28 @@ background:
     justify-content: center;
 
     font-size: 30px;
+
     flex-shrink: 0;
 }
 
 .contacto-form-header h3 {
     margin: 0 0 5px;
+
     color: var(--color-negro);
     font-size: 21px;
 }
 
 .contacto-form-header p {
     margin: 0;
+
     font-size: 13px;
-    color: var(--color-gris);
     line-height: 1.5;
+
+    color: var(--color-gris);
 }
 
-/* CAMPOS */
+
+/* Campos */
 
 .contacto-campo {
     margin-bottom: 20px;
@@ -869,6 +970,7 @@ background:
 
 .contacto-campo label {
     display: block;
+
     margin-bottom: 8px;
 
     font-size: 14px;
@@ -890,6 +992,7 @@ background:
 
     font-family: inherit;
     font-size: 14px;
+
     color: var(--color-negro);
 
     box-sizing: border-box;
@@ -897,6 +1000,9 @@ background:
 
     transition: all 0.25s ease;
 }
+
+
+/* Focus */
 
 .contacto-campo input:focus,
 .contacto-campo select:focus,
@@ -908,26 +1014,36 @@ background:
     box-shadow: 0 0 0 4px rgba(11, 165, 204, 0.10);
 }
 
+
+/* Textarea */
+
 .contacto-campo textarea {
     resize: vertical;
     min-height: 120px;
 }
+
+
+/* Placeholder */
 
 .contacto-campo input::placeholder,
 .contacto-campo textarea::placeholder {
     color: #929da3;
 }
 
-/* AVISO */
+
+/* Aviso */
 
 .contacto-aviso {
     font-size: 12px;
-    color: var(--color-gris);
     line-height: 1.6;
+
+    color: var(--color-gris);
+
     margin: 15px 0;
 }
 
-/* BOTÓN ENVIAR */
+
+/* Botón enviar */
 
 .contacto-enviar {
     width: 100%;
@@ -960,14 +1076,16 @@ background:
 
 .contacto-enviar:hover {
     background: #5bc83a;
+
     transform: translateY(-2px);
 
     box-shadow: 0 8px 20px rgba(110, 211, 78, 0.30);
 }
 
-/* ===================================
+
+/* ==========================================================
    MEDIOS DE CONTACTO
-=================================== */
+========================================================== */
 
 .contacto-medios {
     display: flex;
@@ -978,17 +1096,21 @@ background:
 .contacto-medios > h3 {
     font-size: 25px;
     color: var(--color-negro);
+
     margin: 5px 0 0;
 }
 
 .contacto-medios-descripcion {
     font-size: 15px;
     line-height: 1.7;
+
     color: var(--color-gris);
+
     margin: 0 0 10px;
 }
 
-/* TARJETAS */
+
+/* Tarjetas */
 
 .contacto-tarjeta {
     display: flex;
@@ -1017,12 +1139,12 @@ background:
     box-shadow: 0 10px 30px rgba(11, 165, 204, 0.12);
 }
 
-/* ICONOS */
+
+/* Iconos */
 
 .contacto-icono {
     width: 55px;
     height: 55px;
-
     min-width: 55px;
 
     border-radius: 16px;
@@ -1034,31 +1156,40 @@ background:
     font-size: 25px;
 }
 
+
 /* WhatsApp */
+
 .contacto-icono.whatsapp {
     background: #e5f9eb;
     color: #25D366;
 }
 
+
 /* Email */
+
 .contacto-icono.email {
     background: var(--color-etiqueta);
     color: var(--color-turquesa);
 }
 
+
 /* Facebook */
+
 .contacto-icono.facebook {
     background: #e8f0fe;
     color: #1877F2;
 }
 
+
 /* Instagram */
+
 .contacto-icono.instagram {
     background: #fce8f1;
     color: #C13584;
 }
 
-/* INFORMACIÓN */
+
+/* Información */
 
 .contacto-info {
     flex: 1;
@@ -1088,12 +1219,15 @@ background:
     color: #889399;
 }
 
-/* FLECHA */
+
+/* Flecha */
 
 .contacto-flecha {
     color: var(--color-celeste);
+
     font-size: 15px;
     opacity: 0.7;
+
     flex-shrink: 0;
 }
 
@@ -1102,37 +1236,57 @@ background:
 }
 
 
+/* ==========================================================
+   9. FOOTER
+========================================================== */
+
 footer {
     background-color: #058cb4;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     gap: 12px;
     padding: 15px 0;
 }
 
+
+/* Texto */
+
 .footertexto {
     color: var(--color-blanco);
+
     font-family: 'Montserrat', sans-serif;
     font-size: 0.9rem;
+
     text-align: center;
+
     margin: 0;
     line-height: 1.6;
 }
+
+
+/* Redes sociales */
 
 .footer-redes {
     display: flex;
     align-items: center;
     justify-content: center;
+
     gap: 20px;
 }
 
 .footer-redes a {
     color: var(--color-blanco);
+
     font-size: 24px;
     text-decoration: none;
-    transition: color 0.3s ease, transform 0.3s ease;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
 }
 
 .footer-redes a:hover {
@@ -1140,30 +1294,21 @@ footer {
     transform: translateY(-3px);
 }
 
-/* ===================================
-   WHATSAPP FLOTANTE - DUCCRED
-=================================== */
 
-:root {
-    --wa-verde: #25D366;
-    --wa-verde-oscuro: #075E54;
-    --wa-verde-hover: #1ebe5d;
-    --wa-gris: #F0F2F5;
-    --wa-gris-borde: #D1D7DB;
-    --wa-texto: #3B4A54;
-    --wa-blanco: #FFFFFF;
-}
-.whatsapp-widget{
+/* ==========================================================
+   10. WHATSAPP FLOTANTE
+========================================================== */
+
+.whatsapp-widget {
     font-family: 'Montserrat', sans-serif;
 }
 
 
-/* ===================================
-   BOTÓN FLOTANTE
-=================================== */
+/* Botón flotante */
 
 .whatsapp-flotante {
     position: fixed;
+
     bottom: 25px;
     right: 25px;
 
@@ -1195,12 +1340,12 @@ footer {
     transform: scale(1.08);
 }
 
-/* ===================================
-   FORMULARIO FLOTANTE
-=================================== */
+
+/* Formulario flotante */
 
 .whatsapp-formulario {
     position: fixed;
+
     bottom: 105px;
     right: 25px;
 
@@ -1218,6 +1363,7 @@ footer {
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
 
     padding: 22px;
+
     box-sizing: border-box;
 
     z-index: 1001;
@@ -1227,9 +1373,8 @@ footer {
     display: none;
 }
 
-/* ===================================
-   ENCABEZADO
-=================================== */
+
+/* Encabezado */
 
 .whatsapp-header {
     display: flex;
@@ -1247,6 +1392,7 @@ footer {
 
 .whatsapp-header h3 {
     margin: 0;
+
     font-size: 18px;
     font-weight: 600;
 }
@@ -1275,20 +1421,20 @@ footer {
     background: rgba(255, 255, 255, 0.3);
 }
 
-/* ===================================
-   TEXTO INTRODUCTORIO
-=================================== */
+
+/* Texto introductorio */
 
 .whatsapp-formulario > p {
     font-size: 14px;
-    color: var(--wa-texto);
     line-height: 1.5;
+
+    color: var(--wa-texto);
+
     margin-bottom: 20px;
 }
 
-/* ===================================
-   ETIQUETAS
-=================================== */
+
+/* Etiquetas */
 
 .whatsapp-formulario label {
     display: block;
@@ -1302,15 +1448,13 @@ footer {
     color: var(--wa-texto);
 }
 
-/* ===================================
-   INPUTS, SELECT Y TEXTAREA
-=================================== */
+
+/* Inputs, select y textarea */
 
 .whatsapp-formulario input,
 .whatsapp-formulario select,
 .whatsapp-formulario textarea {
     width: 100%;
-
     padding: 12px 14px;
 
     background: var(--wa-blanco);
@@ -1323,13 +1467,14 @@ footer {
     font-family: inherit;
 
     box-sizing: border-box;
-
     outline: none;
 
     transition: all 0.2s ease;
 }
 
-/* Efecto al seleccionar */
+
+/* Focus */
+
 .whatsapp-formulario input:focus,
 .whatsapp-formulario select:focus,
 .whatsapp-formulario textarea:focus {
@@ -1340,43 +1485,46 @@ footer {
     background: white;
 }
 
+
 /* Placeholder */
+
 .whatsapp-formulario input::placeholder,
 .whatsapp-formulario textarea::placeholder {
     color: #8696A0;
 }
 
+
 /* Textarea */
+
 .whatsapp-formulario textarea {
     resize: vertical;
     min-height: 90px;
 }
 
-/* ===================================
-   TEXTO DE PRIVACIDAD
-=================================== */
+
+/* Privacidad */
 
 .whatsapp-privacidad {
     font-size: 11px;
-    color: #667781;
     line-height: 1.6;
+
+    color: #667781;
+
     margin-top: 15px;
 }
 
-/* ===================================
-   BOTÓN ENVIAR
-=================================== */
+
+/* Botón enviar */
 
 .whatsapp-enviar {
     width: 100%;
+    padding: 14px 18px;
 
     background: var(--wa-verde);
     color: white;
 
     border: none;
     border-radius: 14px;
-
-    padding: 14px 18px;
 
     font-size: 15px;
     font-weight: 600;
@@ -1397,6 +1545,7 @@ footer {
 
 .whatsapp-enviar:hover {
     background: var(--wa-verde-hover);
+
     transform: translateY(-2px);
 
     box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
@@ -1407,15 +1556,54 @@ footer {
 }
 
 
-/* ==============================
-   RESPONSIVE
-================================ */
+/* ==========================================================
+   11. RESPONSIVE
+   BREAKPOINTS ORDENADOS DE MAYOR A MENOR
+========================================================== */
 
-/* ===================================
-   RESPONSIVE - TABLETS
-=================================== */
+
+/* ==========================================================
+   TABLETS - HASTA 950px
+========================================================== */
+
+@media (max-width: 950px) {
+
+    /* 1. PORTADA */
+
+
+    /* 2. PRODUCTOS */
+
+
+    /* 3. TRAYECTORIA */
+
+
+    /* 4. CLIENTES */
+
+
+    /* 5. CONTACTO */
+
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+    }
+
+    .contacto-medios {
+        margin-top: 15px;
+    }
+
+
+    /* 6. FOOTER */
+
+}
+
+
+/* ==========================================================
+   TABLETS - HASTA 900px
+========================================================== */
 
 @media (max-width: 900px) {
+
+    /* 1. PORTADA */
 
     .portada-contenedor {
         gap: 30px;
@@ -1431,13 +1619,78 @@ footer {
     .portada-contenido h1 {
         font-size: 34px;
     }
+
+
+    /* 2. PRODUCTOS */
+
+
+    /* 3. TRAYECTORIA */
+
+
+    /* 4. CLIENTES */
+
+
+    /* 5. CONTACTO */
+
+
+    /* 6. FOOTER */
+
 }
 
-/* ===================================
-   RESPONSIVE - CELULARES
-=================================== */
+
+/* ==========================================================
+   TABLETS PEQUEÑAS - HASTA 768px
+========================================================== */
+
+@media (max-width: 768px) {
+
+    /* 1. PORTADA */
+
+
+    /* 2. PRODUCTOS */
+
+
+    /* 3. TRAYECTORIA */
+
+
+    /* 4. CLIENTES */
+
+    .clientes {
+        padding: 55px 0;
+    }
+
+    .clientes-track {
+        gap: 35px;
+        animation-duration: 18s;
+    }
+
+    .cliente-logo {
+        width: 150px;
+        height: 90px;
+    }
+
+    .clientes-encabezado {
+        margin-bottom: 30px;
+    }
+
+
+    /* 5. CONTACTO */
+
+
+    /* 6. FOOTER */
+
+}
+
+
+/* ==========================================================
+   CELULARES - HASTA 600px
+========================================================== */
 
 @media (max-width: 600px) {
+
+    /* ===================================
+       1. PORTADA
+    =================================== */
 
     .portada {
         padding: 20px 0;
@@ -1483,9 +1736,11 @@ footer {
         width: 100%;
         box-sizing: border-box;
     }
-}
 
-@media (max-width: 600px) {
+
+    /* ===================================
+       2. PRODUCTOS
+    =================================== */
 
     .productos {
         padding: 3rem 3%;
@@ -1508,6 +1763,11 @@ footer {
     .productos-swiper .swiper-button-prev {
         display: none;
     }
+
+
+    /* ===================================
+       3. TRAYECTORIA
+    =================================== */
 
     .trayectoria {
         padding: 65px 6%;
@@ -1549,25 +1809,16 @@ footer {
     .trayectoria-historia p {
         font-size: 0.88rem;
     }
-}
 
-/* ===================================
-   RESPONSIVE
-=================================== */
 
-@media (max-width: 950px) {
+    /* ===================================
+       4. CLIENTES
+    =================================== */
 
-    .contacto-contenedor {
-        grid-template-columns: 1fr;
-        max-width: 650px;
-    }
 
-    .contacto-medios {
-        margin-top: 15px;
-    }
-}
-
-@media (max-width: 600px) {
+    /* ===================================
+       5. CONTACTO
+    =================================== */
 
     .contacto {
         padding: 60px 5%;
@@ -1619,8 +1870,42 @@ footer {
     .contacto-info p {
         font-size: 12px;
     }
+
+
+    /* ===================================
+       6. FOOTER
+    =================================== */
+
 }
+
+
+/* ==========================================================
+   CELULARES PEQUEÑOS - HASTA 480px
+========================================================== */
+
 @media (max-width: 480px) {
+
+    /* 1. PORTADA */
+
+
+    /* 2. PRODUCTOS */
+
+
+    /* 3. TRAYECTORIA */
+
+
+    /* 4. CLIENTES */
+
+
+    /* 5. CONTACTO */
+
+
+    /* 6. FOOTER */
+
+
+    /* ===================================
+       7. WHATSAPP FLOTANTE
+    =================================== */
 
     .whatsapp-flotante {
         width: 55px;
@@ -1654,5 +1939,18 @@ footer {
     .whatsapp-header h3 {
         font-size: 16px;
     }
+
 }
 
+
+/* ==========================================================
+   12. ACCESIBILIDAD
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .clientes-track {
+        animation: none;
+    }
+
+}
