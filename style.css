@@ -17,14 +17,49 @@
     --color-negro: #222222;
 }
 
+/* Desplazamiento suave */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--altura-header, 0px);
+}
 
 /* CONTENEDOR GENERAL */
+
+/* ===================================
+   HEADER FLOTANTE - DUCCRED
+=================================== */
+
+header {
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border: none;
+    border-radius: 0;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    z-index: 999;
+}
+
+
 .menu {
     width: 100%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     padding: 1rem 3%;
+
     box-sizing: border-box;
 }
 
@@ -74,6 +109,168 @@
 .itemmenu a:hover {
     color: var(--color-turquesa);
 }
+
+/* ===================================
+   PORTADA PRINCIPAL - DUCCRED
+=================================== */
+
+.portada {
+    width: 100%;
+    padding: 15px 0;
+    background: var(--color-fondo);
+    
+}
+
+/* Rectángulo principal */
+.portada-contenedor {
+    width: 98%;
+    max-width: 1400px;
+    min-height: 480px;
+
+    margin: 0 auto;
+    padding: 50px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+background:
+    radial-gradient(
+        circle at 15% 20%,
+        rgba(110, 211, 78, 0.35) 0%,
+        transparent 40%
+    ),
+
+    radial-gradient(
+        circle at 85% 80%,
+        rgba(255, 255, 255, 0.20) 0%,
+        transparent 45%
+    ),
+
+    linear-gradient(
+        135deg,
+        var(--color-celeste) 0%,
+        var(--color-turquesa) 55%,
+        #046d8d 100%
+    );
+
+    box-shadow:
+    0 20px 45px rgba(5, 140, 180, 0.20),
+    inset 0 2px 3px rgba(255, 255, 255, 0.25),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.08);
+
+    /* Superior izquierda e inferior derecha redondeadas */
+    border-radius: 90px 0 90px 0;
+
+    overflow: hidden;
+}
+
+/* ===================================
+   IMAGEN CIRCULAR
+=================================== */
+
+.portada-imagen {
+    flex: 0 0 33%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portada-imagen img {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+
+    border: 8px solid rgba(255, 255, 255, 0.85);
+
+    box-shadow:
+    0 0 0 5px rgba(110, 211, 78, 0.35),
+    0 15px 35px rgba(0, 0, 0, 0.20);
+}
+
+/* ===================================
+   CONTENIDO DERECHO
+=================================== */
+
+.portada-contenido {
+    flex: 1;
+    color: var(--color-blanco);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Etiqueta */
+.portada-etiqueta {
+    display: inline-block;
+
+    background: var(--color-etiqueta);
+    color: var(--color-turquesa);
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+/* Título */
+.portada-contenido h1 {
+    font-size: clamp(30px, 4vw, 52px);
+    line-height: 1.15;
+
+    margin: 22px 0;
+    font-weight: 800;
+    font-family: 'Oswald', sans-serif;
+}
+
+.portada-contenido h1 span {
+    color: var(--color-verde);
+}
+
+/* Descripción */
+.portada-contenido p {
+    font-size: 17px;
+    line-height: 1.7;
+
+    max-width: 550px;
+
+    margin-bottom: 30px;
+}
+
+/* Botón */
+.portada-boton {
+    display: inline-block;
+
+    background: var(--color-verde);
+    color: var(--color-negro);
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.portada-boton:hover {
+    background: var(--color-blanco);
+    color: var(--color-turquesa);
+
+    transform: translateY(-3px);
+}
+
 
 
 /* ==============================
@@ -380,6 +577,362 @@
     margin-bottom: 15px;
 }
 
+/* ===================================
+   SECCIÓN CONTACTO - DUCCRED
+=================================== */
+
+.contacto {
+    width: 100%;
+    padding: 90px 5%;
+    background: var(--color-fondo);
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ENCABEZADO */
+
+.contacto-encabezado {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.contacto-etiqueta {
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--color-etiqueta);
+    color: var(--color-turquesa);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.contacto-encabezado h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    color: var(--color-celeste);
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.contacto-encabezado p {
+    font-size: 17px;
+    color: var(--color-gris);
+    line-height: 1.7;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contacto-contenedor {
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 35px;
+
+    align-items: start;
+}
+
+/* ===================================
+   FORMULARIO
+=================================== */
+
+.contacto-formulario {
+    background: var(--color-blanco);
+    padding: 35px;
+
+    border-radius: 24px;
+
+    border: 1px solid #e5e9ec;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+}
+
+/* HEADER DEL FORMULARIO */
+
+.contacto-form-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #e5e9ec;
+}
+
+.contacto-form-header > i {
+    width: 55px;
+    height: 55px;
+
+    background: var(--color-verde);
+    color: white;
+
+    border-radius: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.contacto-form-header h3 {
+    margin: 0 0 5px;
+    color: var(--color-negro);
+    font-size: 21px;
+}
+
+.contacto-form-header p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--color-gris);
+    line-height: 1.5;
+}
+
+/* CAMPOS */
+
+.contacto-campo {
+    margin-bottom: 20px;
+}
+
+.contacto-campo label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: var(--color-gris);
+}
+
+.contacto-campo input,
+.contacto-campo select,
+.contacto-campo textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    background: var(--color-fondo);
+
+    border: 1px solid #dce3e7;
+    border-radius: 12px;
+
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--color-negro);
+
+    box-sizing: border-box;
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+.contacto-campo input:focus,
+.contacto-campo select:focus,
+.contacto-campo textarea:focus {
+    border-color: var(--color-celeste);
+
+    background: white;
+
+    box-shadow: 0 0 0 4px rgba(11, 165, 204, 0.10);
+}
+
+.contacto-campo textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contacto-campo input::placeholder,
+.contacto-campo textarea::placeholder {
+    color: #929da3;
+}
+
+/* AVISO */
+
+.contacto-aviso {
+    font-size: 12px;
+    color: var(--color-gris);
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* BOTÓN ENVIAR */
+
+.contacto-enviar {
+    width: 100%;
+    padding: 16px 20px;
+
+    background: var(--color-verde);
+    color: var(--color-negro);
+
+    border: none;
+    border-radius: 14px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    box-shadow: 0 5px 15px rgba(110, 211, 78, 0.20);
+
+    transition: all 0.3s ease;
+}
+
+.contacto-enviar i {
+    font-size: 21px;
+}
+
+.contacto-enviar:hover {
+    background: #5bc83a;
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(110, 211, 78, 0.30);
+}
+
+/* ===================================
+   MEDIOS DE CONTACTO
+=================================== */
+
+.contacto-medios {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contacto-medios > h3 {
+    font-size: 25px;
+    color: var(--color-negro);
+    margin: 5px 0 0;
+}
+
+.contacto-medios-descripcion {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--color-gris);
+    margin: 0 0 10px;
+}
+
+/* TARJETAS */
+
+.contacto-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 22px;
+
+    background: white;
+
+    border: 1px solid #e5e9ec;
+    border-radius: 18px;
+
+    text-decoration: none;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+
+    transition: all 0.3s ease;
+}
+
+.contacto-tarjeta:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--color-celeste);
+
+    box-shadow: 0 10px 30px rgba(11, 165, 204, 0.12);
+}
+
+/* ICONOS */
+
+.contacto-icono {
+    width: 55px;
+    height: 55px;
+
+    min-width: 55px;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+}
+
+/* WhatsApp */
+.contacto-icono.whatsapp {
+    background: #e5f9eb;
+    color: #25D366;
+}
+
+/* Email */
+.contacto-icono.email {
+    background: var(--color-etiqueta);
+    color: var(--color-turquesa);
+}
+
+/* Facebook */
+.contacto-icono.facebook {
+    background: #e8f0fe;
+    color: #1877F2;
+}
+
+/* Instagram */
+.contacto-icono.instagram {
+    background: #fce8f1;
+    color: #C13584;
+}
+
+/* INFORMACIÓN */
+
+.contacto-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.contacto-info h4 {
+    margin: 0 0 5px;
+
+    font-size: 17px;
+    color: var(--color-negro);
+}
+
+.contacto-info p {
+    margin: 0 0 4px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: var(--color-gris);
+
+    overflow-wrap: anywhere;
+}
+
+.contacto-info span {
+    font-size: 12px;
+    color: #889399;
+}
+
+/* FLECHA */
+
+.contacto-flecha {
+    color: var(--color-celeste);
+    font-size: 15px;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+
+.contacto-tarjeta:hover .contacto-flecha {
+    opacity: 1;
+}
+
 
 footer {
     background-color: #058cb4;
@@ -419,10 +972,350 @@ footer {
     transform: translateY(-3px);
 }
 
+/* ===================================
+   WHATSAPP FLOTANTE - DUCCRED
+=================================== */
+
+:root {
+    --wa-verde: #25D366;
+    --wa-verde-oscuro: #075E54;
+    --wa-verde-hover: #1ebe5d;
+    --wa-gris: #F0F2F5;
+    --wa-gris-borde: #D1D7DB;
+    --wa-texto: #3B4A54;
+    --wa-blanco: #FFFFFF;
+}
+.whatsapp-widget{
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* ===================================
+   BOTÓN FLOTANTE
+=================================== */
+
+.whatsapp-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 65px;
+    height: 65px;
+
+    background: var(--wa-verde);
+    color: var(--wa-blanco);
+
+    border: none;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.20);
+
+    z-index: 1000;
+
+    transition: all 0.3s ease;
+}
+
+.whatsapp-flotante:hover {
+    background: var(--wa-verde-hover);
+    transform: scale(1.08);
+}
+
+/* ===================================
+   FORMULARIO FLOTANTE
+=================================== */
+
+.whatsapp-formulario {
+    position: fixed;
+    bottom: 105px;
+    right: 25px;
+
+    width: 350px;
+    max-width: calc(100vw - 30px);
+    max-height: calc(100dvh - 125px);
+
+    overflow-y: auto;
+
+    background: var(--wa-gris);
+
+    border: 1px solid var(--wa-gris-borde);
+    border-radius: 22px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+
+    padding: 22px;
+    box-sizing: border-box;
+
+    z-index: 1001;
+}
+
+.whatsapp-formulario[hidden] {
+    display: none;
+}
+
+/* ===================================
+   ENCABEZADO
+=================================== */
+
+.whatsapp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: var(--wa-verde-oscuro);
+    color: var(--wa-blanco);
+
+    margin: -22px -22px 20px;
+    padding: 20px;
+
+    border-radius: 22px 22px 0 0;
+}
+
+.whatsapp-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.whatsapp-header button {
+    width: 32px;
+    height: 32px;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: background 0.2s;
+}
+
+.whatsapp-header button:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===================================
+   TEXTO INTRODUCTORIO
+=================================== */
+
+.whatsapp-formulario > p {
+    font-size: 14px;
+    color: var(--wa-texto);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* ===================================
+   ETIQUETAS
+=================================== */
+
+.whatsapp-formulario label {
+    display: block;
+
+    margin-top: 14px;
+    margin-bottom: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--wa-texto);
+}
+
+/* ===================================
+   INPUTS, SELECT Y TEXTAREA
+=================================== */
+
+.whatsapp-formulario input,
+.whatsapp-formulario select,
+.whatsapp-formulario textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    background: var(--wa-blanco);
+    color: var(--wa-texto);
+
+    border: 1px solid var(--wa-gris-borde);
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+}
+
+/* Efecto al seleccionar */
+.whatsapp-formulario input:focus,
+.whatsapp-formulario select:focus,
+.whatsapp-formulario textarea:focus {
+    border-color: var(--wa-verde);
+
+    box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.15);
+
+    background: white;
+}
+
+/* Placeholder */
+.whatsapp-formulario input::placeholder,
+.whatsapp-formulario textarea::placeholder {
+    color: #8696A0;
+}
+
+/* Textarea */
+.whatsapp-formulario textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* ===================================
+   TEXTO DE PRIVACIDAD
+=================================== */
+
+.whatsapp-privacidad {
+    font-size: 11px;
+    color: #667781;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* ===================================
+   BOTÓN ENVIAR
+=================================== */
+
+.whatsapp-enviar {
+    width: 100%;
+
+    background: var(--wa-verde);
+    color: white;
+
+    border: none;
+    border-radius: 14px;
+
+    padding: 14px 18px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 18px;
+
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.whatsapp-enviar:hover {
+    background: var(--wa-verde-hover);
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
+}
+
+.whatsapp-enviar:active {
+    transform: scale(0.98);
+}
+
 
 /* ==============================
    RESPONSIVE
 ================================ */
+
+/* ===================================
+   RESPONSIVE - TABLETS
+=================================== */
+
+@media (max-width: 900px) {
+
+    .portada-contenedor {
+        gap: 30px;
+        padding: 40px;
+
+        border-radius: 65px 0 65px 0;
+    }
+
+    .portada-imagen {
+        flex: 0 0 35%;
+    }
+
+    .portada-contenido h1 {
+        font-size: 34px;
+    }
+}
+
+/* ===================================
+   RESPONSIVE - CELULARES
+=================================== */
+
+@media (max-width: 600px) {
+
+    .portada {
+        padding: 20px 0;
+    }
+
+    .portada-contenedor {
+        width: 92%;
+
+        flex-direction: column;
+        text-align: center;
+
+        padding: 35px 25px;
+        gap: 25px;
+
+        border-radius: 45px 0 45px 0;
+    }
+
+    .portada-imagen {
+        flex: none;
+        width: 100%;
+    }
+
+    .portada-imagen img {
+        width: 200px;
+        max-width: 100%;
+
+        border-width: 6px;
+    }
+
+    .portada-contenido h1 {
+        font-size: 30px;
+    }
+
+    .portada-contenido p {
+        font-size: 15px;
+    }
+
+    .portada-etiqueta {
+        font-size: 10px;
+    }
+
+    .portada-boton {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
 
 @media (max-width: 600px) {
 
@@ -490,4 +1383,108 @@ footer {
     }
 }
 
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 950px) {
+
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+    }
+
+    .contacto-medios {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .contacto {
+        padding: 60px 5%;
+    }
+
+    .contacto-encabezado {
+        margin-bottom: 35px;
+    }
+
+    .contacto-encabezado p {
+        font-size: 15px;
+    }
+
+    .contacto-formulario {
+        padding: 22px;
+        border-radius: 20px;
+    }
+
+    .contacto-form-header {
+        gap: 12px;
+    }
+
+    .contacto-form-header > i {
+        width: 45px;
+        height: 45px;
+        font-size: 25px;
+    }
+
+    .contacto-form-header h3 {
+        font-size: 18px;
+    }
+
+    .contacto-tarjeta {
+        padding: 17px;
+        gap: 13px;
+    }
+
+    .contacto-icono {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 22px;
+    }
+
+    .contacto-info h4 {
+        font-size: 15px;
+    }
+
+    .contacto-info p {
+        font-size: 12px;
+    }
+}
+@media (max-width: 480px) {
+
+    .whatsapp-flotante {
+        width: 55px;
+        height: 55px;
+
+        bottom: 15px;
+        right: 15px;
+
+        font-size: 30px;
+    }
+
+    .whatsapp-formulario {
+        bottom: 85px;
+        right: 15px;
+
+        width: calc(100vw - 30px);
+        max-height: calc(100dvh - 105px);
+
+        padding: 18px;
+
+        border-radius: 20px;
+    }
+
+    .whatsapp-header {
+        margin: -18px -18px 18px;
+        padding: 18px;
+
+        border-radius: 20px 20px 0 0;
+    }
+
+    .whatsapp-header h3 {
+        font-size: 16px;
+    }
+}
 
