@@ -7,7 +7,7 @@
 const clientes = [
     {
         nombre: "AMEBO",
-        logo: "imagenes/amebo-logo.png"
+        logo: "imagenes/logo-amebo.png"
     },
     {
         nombre: "AGINCO",
