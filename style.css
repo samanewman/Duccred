@@ -578,6 +578,174 @@ background:
 }
 
 /* ===================================
+   SECCIÓN CLIENTES - DUCCRED
+=================================== */
+
+.clientes {
+    width: 100%;
+    padding: 75px 0;
+    background: var(--color-blanco);
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ENCABEZADO */
+
+.clientes-encabezado {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 45px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.clientes-encabezado h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    color: var(--color-celeste);
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.clientes-encabezado p {
+    font-size: 16px;
+    color: var(--color-gris);
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* CONTENEDOR DEL CARRUSEL */
+
+.clientes-carrusel {
+    width: 100%;
+    overflow: hidden;
+
+    position: relative;
+
+    padding: 25px 0;
+
+    /* Difuminado en los extremos */
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 12%,
+        black 88%,
+        transparent
+    );
+}
+/* ===================================
+   CLIENTES - MODO ESTÁTICO
+=================================== */
+
+.clientes-track.clientes-estatico {
+    width: 100%;
+
+    justify-content: center;
+
+    animation: none;
+}
+
+/* Cuando hay un solo cliente, sin difuminado */
+.clientes-carrusel:has(.clientes-estatico) {
+    mask-image: none;
+}
+
+/* PISTA DE LOGOS */
+
+.clientes-track {
+    display: flex;
+    align-items: center;
+
+    width: max-content;
+    gap: 70px;
+
+    animation: moverClientes 25s linear infinite;
+}
+
+/* LOGOS */
+
+.cliente-logo {
+    flex: 0 0 auto;
+
+    width: 220px;
+    height: 120px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cliente-logo img {
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    filter: grayscale(100%);
+    opacity: 0.75;
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO HOVER */
+
+.cliente-logo img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* PAUSAR AL PASAR EL MOUSE */
+
+.clientes-carrusel:hover .clientes-track {
+    animation-play-state: paused;
+}
+
+/* ANIMACIÓN */
+
+@keyframes moverClientes {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(
+            calc(-50% - 35px)
+        );
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .clientes {
+        padding: 55px 0;
+    }
+
+    .clientes-track {
+        gap: 35px;
+        animation-duration: 18s;
+    }
+
+    .cliente-logo {
+        width: 150px;
+        height: 90px;
+    }
+
+    .clientes-encabezado {
+        margin-bottom: 30px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .clientes-track {
+        animation: none;
+    }
+}
+
+/* ===================================
    SECCIÓN CONTACTO - DUCCRED
 =================================== */
 
