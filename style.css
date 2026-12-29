@@ -1609,6 +1609,118 @@ footer {
     transform: scale(0.98);
 }
 
+/* ===================================
+   DETALLE DE PRODUCTOS - DUCCRED
+=================================== */
+
+.detalle-producto {
+    background: var(--color-fondo);
+    padding: 70px 5%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.detalle-contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    padding: clamp(25px, 5vw, 60px);
+
+    background: var(--color-blanco);
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+}
+
+.detalle-etiqueta {
+    display: inline-block;
+
+    background: var(--color-etiqueta);
+    color: var(--color-turquesa);
+
+    padding: 8px 18px;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.detalle-contenedor h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(32px, 5vw, 48px);
+
+    color: var(--color-celeste);
+
+    margin: 25px 0;
+}
+
+.detalle-monto {
+    display: inline-block;
+
+    background: var(--color-verde);
+    color: var(--color-negro);
+
+    padding: 15px 25px;
+
+    border-radius: 15px;
+
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 800;
+}
+
+.detalle-contenedor h2 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--color-turquesa);
+
+    margin-top: 35px;
+}
+
+.detalle-descripcion {
+    color: var(--color-gris);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ===================================
+   REQUISITOS DE PRODUCTOS
+=================================== */
+
+.detalle-requisitos {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.detalle-requisitos li {
+    position: relative;
+
+    padding: 12px 15px 12px 42px;
+    margin-bottom: 12px;
+
+    background: var(--color-fondo);
+
+    border-radius: 12px;
+
+    color: var(--color-gris);
+    font-family: 'Montserrat', sans-serif;
+
+    line-height: 1.6;
+}
+
+/* Icono verde antes de cada requisito */
+
+.detalle-requisitos li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 15px;
+
+    color: var(--color-verde);
+
+    font-weight: 900;
+    font-size: 18px;
+}
+
 
 /* ==========================================================
    11. RESPONSIVE
