@@ -79,10 +79,10 @@
     <main>
 
 <!-- ===================================
-     INFORMACIÓN DEL PRODUCTO ANSES
+     INFORMACIÓN DEL PRODUCTO
 =================================== -->
 
-        <!-- INFORMACIÓN DEL PRODUCTO ANSES -->
+        <!-- INFORMACIÓN DEL PRODUCTO -->
         <section class="detalle-producto">
 
             <div class="detalle-contenedor" id="detalleProducto">
@@ -471,14 +471,6 @@
                 <p class="detalle-descripcion">
                     ${productoAnses.descripcionLarga || productoAnses.descripcion}
                 </p>
-
-                <h2>Requisitos</h2>
-
-                <ul class="detalle-requisitos">
-                    ${(productoAnses.requisitos || [])
-                        .map(requisito => "<li>" + requisito + "</li>")
-                        .join("")}
-                </ul>
             `;
         }
     </script>

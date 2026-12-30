@@ -7,12 +7,7 @@ const productos = [
         descripcion: "Jubilados y pensionados de ANSES.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a jubilados y pensionados de ANSES. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$3.000.000",
-        link: "productos/anses.html",
-        requisitos: [
-        "Ser Jubilado o pensionado",
-        "Recibo de haberes ANSES",
-        "Requisito 3"
-        ]
+        link: "productos/anses.html"
     },
 
     {
@@ -21,12 +16,7 @@ const productos = [
         descripcion: "Financiación para beneficiarios del Decreto 352.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a beneficiarios del decreto 352. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$10.000.000",
-        link: "productos/decreto-352.html",
-        requisitos: [
-        "Recibo de haberes",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/decreto-352.html"
     },
 
     {
@@ -35,12 +25,7 @@ const productos = [
         descripcion: "Jubilados y pensionados del Instituto de Previsión Social.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a jubilados y pensionados de IPS. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$3.000.000",
-        link: "productos/ips.html",
-        requisitos: [
-        "Ser jubilado o pensionado",
-        "Documentación IPS",
-        "Requisito 3"
-        ]
+        link: "productos/ips.html"
     },
 
     {
@@ -49,12 +34,7 @@ const productos = [
         descripcion: "Financiación para personal del Servicio Penitenciario.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a personal del sistema penitenciario. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$3.000.000",
-        link: "productos/servicio-penitenciario.html",
-        requisitos: [
-        "Recibo de haberes Servicio Penitenciario",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/servicio-penitenciario.html"
     },
 
     {
@@ -63,12 +43,7 @@ const productos = [
         descripcion: "Administración Pública Nacional, jubilados y pensionados de la Caja de Policía Federal e IAF.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a personal de la administración pública de Nación, jubilados y pensionados de la caja de la policía federal e IAF. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$1.500.000",
-        link: "productos/cbu-nacion.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/cbu-nacion.html"
     },
 
     {
@@ -77,12 +52,7 @@ const productos = [
         descripcion: "Policía de la Provincia de Buenos Aires.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a personal policial bonaerense. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$2.000.000",
-        link: "productos/policia-bonaerense.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/policia-bonaerense.html"
     },
 
     {
@@ -91,12 +61,7 @@ const productos = [
         descripcion: "Financiación por haberes para personal de la Policía de la Ciudad.",    
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a personal policial de la Ciudad de Buenos Aires. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$5.000.000",
-        link: "productos/policia-ciudad.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/policia-ciudad.html"
     },
 
     {
@@ -105,12 +70,7 @@ const productos = [
         descripcion: "Financiación por haberes para personal del Ministerio de Salud.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a personal del Ministerio de Salud. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$1.500.000",
-        link: "productos/ministerio-salud.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/ministerio-salud.html"
     },
 
     {
@@ -119,12 +79,7 @@ const productos = [
         descripcion: "Financiación para clientes del Banco Provincia.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a clientes de BAPRO. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$1.500.000",
-        link: "productos/cbu-bapro.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/cbu-bapro.html"
     },
 
     {
@@ -133,12 +88,7 @@ const productos = [
         descripcion: "Empleados de todos los organismos de C.A.B.A.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a empleados de GCBA. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$10.000.000",
-        link: "productos/gcba.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/gcba.html"
     },
 
     {
@@ -147,12 +97,7 @@ const productos = [
         descripcion: "Financiación para retirados de la Caja de Policía Federal.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a retirados de Mi Caja de la Policía Federal. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$1.500.000",
-        link: "productos/retirados-caja.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/retirados-caja.html"
     },
 
     {
@@ -161,12 +106,7 @@ const productos = [
         descripcion: "Financiación por haberes para docentes y auxiliares de la Dirección General de Cultura y Educación.",
         descripcionLarga: "Accedé a nuestras opciones de financiación destinadas a docentes y auxiliares de la Dirección Gral. de Cultura y Educación. En Duccred te acompañamos durante el proceso de consulta para que puedas conocer las alternativas disponibles según tu situación.",
         monto: "$5.000.000",
-        link: "productos/cultura-educacion.html",
-        requisitos: [
-        "Requisito 1",
-        "Requisito 2",
-        "Requisito 3"
-        ]
+        link: "productos/cultura-educacion.html"
     }
 
 ];
@@ -191,7 +131,7 @@ if (contenedor){
 
                     <h3>${producto.titulo}</h3>
 
-                    <p>${producto.descripcionCorta}</p>
+                    <p>${producto.descripcion}</p>
 
                     <div class="monto-producto">
                         Hasta ${producto.monto}
